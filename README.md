@@ -18,6 +18,10 @@
   <a href="https://developer.apple.com/ios/"><img src="https://img.shields.io/badge/iOS-15.0%2B-000000.svg?logo=apple&logoColor=white" alt="iOS"></a>
 </p>
 
+<p align="center">
+  <a href="https://origintech.live/products/composeshield" target="_blank" rel="noopener" style="display:block;max-width:340px;padding:16px;border:1px solid #e4e4e4;border-radius:16px;background:#fff;color:#111;text-decoration:none;font-family:system-ui,sans-serif"><span style="display:flex;gap:12px;align-items:center"><img src="https://origintech.live/img/public/composeshield-logo.png" width="48" height="48" alt="" style="border-radius:12px;display:block;flex-shrink:0"><span><strong style="display:block;font-size:16px">ComposeShield</strong><span style="display:block;font-size:13px;color:#555;line-height:1.35;margin-top:2px">Block screenshots and screen recording of sensitive screens in Kotlin Multiplatform apps on Android and iOS</span></span></span><img src="https://origintech.live/badge.svg" alt="Featured on Origin Tech" width="150" height="33" style="display:block;margin-top:12px"></a>
+</p>
+
 ---
 
 ## Overview
